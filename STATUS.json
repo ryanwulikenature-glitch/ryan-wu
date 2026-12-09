@@ -1,16 +1,16 @@
 {
   "latest_poll": {
-    "poll_id": "2026-12-08T16:18:11.455379+00:00_6f94b09a",
-    "started_utc": "2026-12-08T16:18:11.455379+00:00",
-    "completed_utc": "2026-12-08T16:18:12.271508+00:00",
+    "poll_id": "2026-12-09T01:56:46.487010+00:00_b125a2da",
+    "started_utc": "2026-12-09T01:56:46.487010+00:00",
+    "completed_utc": "2026-12-09T01:56:47.006260+00:00",
     "status": "ok",
     "station_count": 30,
-    "scope": "github_actions_run=48104197157; attempt=1; event=schedule; prospective only"
+    "scope": "github_actions_run=48209005478; attempt=1; event=schedule; prospective only"
   },
   "quality_counts": {
     "station_absent_from_information": 2,
     "valid": 28
   },
-  "daily_archive": "data/2026-12-08.jsonl.gz",
+  "daily_archive": "data/2026-12-09.jsonl.gz",
   "scope": "Actual sample only. Check timestamp freshness and workflow run history; not a continuous-uptime claim."
 }
