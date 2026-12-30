@@ -1,11 +1,11 @@
 {
   "latest_poll": {
-    "poll_id": "2026-12-30T03:05:56.107610+00:00_5f6f54fa",
-    "started_utc": "2026-12-30T03:05:56.107610+00:00",
-    "completed_utc": "2026-12-30T03:05:56.289551+00:00",
+    "poll_id": "2026-12-30T10:35:20.771013+00:00_778c6710",
+    "started_utc": "2026-12-30T10:35:20.771013+00:00",
+    "completed_utc": "2026-12-30T10:35:22.000768+00:00",
     "status": "ok",
     "station_count": 30,
-    "scope": "github_actions_run=52668115090; attempt=1; event=schedule; prospective only"
+    "scope": "github_actions_run=52732032160; attempt=1; event=schedule; prospective only"
   },
   "quality_counts": {
     "stale_or_future_source_report": 1,
